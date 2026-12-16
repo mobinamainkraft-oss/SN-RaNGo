@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090711">
+<meta name="application-name" content="SN RaNGo">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SN RaNGo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="description" content="SN RaNGo Free Fire sensitivity helper">
+<title>SN RaNGo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#090711;--panel:#151020;--purple:#9b5cff;--pink:#d34cff;--muted:#b9aecb;--line:#34234c}
+*{box-sizing:border-box}
+
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#3b1761 0,transparent 45%),var(--bg);color:#fff;font-family:'Orbitron',Tahoma,Arial,sans-serif;min-height:100vh}
+.fa-text{font-family:'Vazirmatn','Noto Naskh Arabic',Tahoma,sans-serif!important;font-weight:600;letter-spacing:0;line-height:1.9}
+h1,.logo,.tile b,.result strong{ text-shadow:0 0 10px #c084fc55}
+.wrap{max-width:520px;margin:auto;padding:22px 16px 40px}.logo{font-size:30px;font-weight:900;letter-spacing:1px;text-align:center;text-shadow:0 0 18px #a855f7;margin:14px 0 4px}.sub{text-align:center;color:var(--muted);font-size:12px}
+.card{background:linear-gradient(145deg,#1d142b,#100d19);border:1px solid var(--line);border-radius:22px;padding:20px;margin-top:18px;box-shadow:0 12px 40px #0008}
+.hero{min-height:250px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(circle at 50% 40%,#7137a8 0,#241238 35%,#100c18 75%);overflow:hidden}
+.emblem{width:112px;height:112px;border-radius:28px;border:2px solid #c084fc;display:grid;place-items:center;font-size:30px;font-weight:1000;transform:rotate(-5deg);box-shadow:0 0 35px #9333ea,inset 0 0 22px #9333ea;margin-bottom:16px}
+h1{font-size:24px;margin:6px 0}p{color:var(--muted);line-height:1.8;font-size:13px}
+button{border:0;border-radius:13px;padding:14px 18px;font-size:14px;font-weight:bold;cursor:pointer;color:#fff;background:linear-gradient(100deg,#7c3aed,#c026d3);width:100%;margin-top:10px;box-shadow:0 5px 22px #9333ea44}
+button.secondary{background:#251a35;border:1px solid #573b78;box-shadow:none}
+.hidden{display:none}.tag{display:inline-block;background:#29183c;border:1px solid #573b78;color:#d9b8ff;border-radius:30px;padding:6px 11px;font-size:11px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.spec{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.tile{background:#0e0b15;border:1px solid #30213f;border-radius:13px;padding:12px}.tile small{color:var(--muted);display:block;margin-bottom:7px}.tile b{font-size:14px}
+label{display:block;color:#e9ddf7;font-size:13px;margin:16px 0 8px}select,input{width:100%;padding:14px;border-radius:11px;border:1px solid #8b5cf6;background:#0d0a14;color:#fff;font-size:15px;min-height:48px}
+.phone-select{display:block!important;visibility:visible!important;opacity:1!important;appearance:auto!important;color:#fff!important;background:#0d0a14!important;border:2px solid #9b5cff!important;font-weight:700}
+.fire-choices .choice{margin-top:0;width:auto;box-shadow:none;background:#0e0b15;border:1px solid #49315f;color:#fff}
+.fire-choices .choice.active{border:2px solid #c084fc;background:#321b4b;box-shadow:0 0 16px #9333ea55}
+.choices{display:flex;gap:9px}
+.socials{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.social{display:block;text-align:center;text-decoration:none;color:#fff;background:#100b19;border:1px solid #49315f;border-radius:14px;padding:12px 8px}.brand-icon{display:block;width:34px;height:34px;margin:0 auto 7px}.social small{display:block;color:#d7c2ef;font-size:11px;direction:ltr;margin-top:4px}.creator{text-align:center;color:#e9ddf7;font-size:13px;margin:2px 0 12px}.speed .choice{font-size:13px;line-height:1.8}.choice{flex:1;background:#0e0b15;border:1px solid #49315f;border-radius:12px;padding:13px 5px;text-align:center;cursor:pointer}.choice.active{border-color:#c084fc;background:#321b4b;box-shadow:0 0 16px #9333ea55}
+.result{border:1px solid #69429a;background:#1a1027;border-radius:15px;padding:14px;margin-top:14px}.result strong{color:#d8b4fe}.note{font-size:11px;color:#a99bb9;line-height:1.7}
+footer{text-align:center;color:#71647e;font-size:11px;margin-top:22px}
+</style></head>
+<body><main class="wrap">
+<div class="logo">SN RaNGo</div><div class="sub">FREE FIRE • SENSITIVITY AI</div>
+<section id="welcome" class="card hero">
+ <div class="emblem">SN<br>R</div><span class="tag">WELCOME TO MY CHANNEL</span>
+ <h1>به دنیای SN RaNGo خوش اومدی</h1>
+ <p id="ytStatus">برای دیدن کانال رسمی RaNGo روی دکمه زیر بزن؛ بعد از برگشت می‌تونی وارد برنامه بشی.</p>
+ <a class="social" href="https://www.youtube.com/@RaNGo_Cx" target="_blank" rel="noopener" style="width:100%;margin-top:8px">▶️ باز کردن کانال یوتیوب <small>@RaNGo_Cx</small></a>
+ <button class="secondary" onclick="enterApp()">ورود به برنامه SN RaNGo</button>
+ <p class="note">باز شدن خودکار یوتیوب توسط مرورگرها محدود می‌شه؛ این روش مطمئن‌تره.</p>
+</section>
+<section id="app" class="hidden">
+ <div class="card">
+  <div class="row"><b>منوی SN RaNGo</b><span class="tag">نسخه 2.2</span></div>
+  <div class="result" style="text-align:center;margin:14px 0">
+   <div style="font-weight:700;color:#d8b4fe">سازنده برنامه</div>
+   <div style="font-size:15px;margin-top:5px">سازنده برنامه: نسخه اولیه SN RaNGo</div>
+   <div style="height:1px;background:#49315f;margin:13px 0"></div>
+   <div class="socials">
+    <a class="social" href="https://www.youtube.com/@RaNGo_Cx" target="_blank" rel="noopener">
+     <svg class="brand-icon" viewBox="0 0 48 34" aria-label="YouTube"><rect x="1" y="1" width="46" height="32" rx="9" fill="#FF0033"/><path d="M20 10.2 32 17 20 23.8Z" fill="#fff"/></svg>
+     <b>YouTube</b><small>@RaNGo_Cx</small>
+    </a>
+    <a class="social" href="https://t.me/Pv_RaNGo" target="_blank" rel="noopener">
+     <svg class="brand-icon" viewBox="0 0 48 48" aria-label="Telegram"><circle cx="24" cy="24" r="23" fill="#229ED9"/><path d="m10 23 26-10-6.2 24-8.1-7-4.3 4.1.8-8.4L34 17 17.4 27.1Z" fill="#fff"/></svg>
+     <b>Telegram</b><small>@Pv_RaNGo</small>
+    </a>
+   </div>
+  </div>
+  <p>مشخصات گوشی و سبک بازی خودت رو انتخاب کن تا پیشنهاد سنس متناسب‌تری بگیری.</p>
+  <label for="phoneBrand">انتخاب برند گوشی | PHONE BRAND</label>
+  <select id="phoneBrand" class="phone-select">
+   <option value="poco">POCO</option>
+   <option value="huawei">HUAWEI</option>
+   <option value="samsung">SAMSUNG</option>
+   <option value="xiaomi">Xiaomi</option>
+   <option value="iphone_old">iPhone 6–11</option>
+   <option value="iphone_new">iPhone 11–17</option>
+  </select>
+  <div class="spec">
+   <div class="tile"><small>گوشی انتخاب‌شده</small><b id="brandLabel">POCO</b></div>
+   <div class="tile"><small>وضعیت ساخت</small><b id="buildStatus">آماده ساخت</b></div>
+  </div>
+  <label>سبک بازی</label>
+  <select id="playStyle">
+   <option value="rush">هجومی و راش ⚡</option>
+   <option value="balanced" selected>متعادل 🎯</option>
+   <option value="headshot">هدشات و درگ‌شات 🔥</option>
+   <option value="sniper">اسنایپر و نشانه‌گیری دقیق 🎯</option>
+  </select>
+  <label>نحوه کنترل</label>
+  <select id="control">
+   <option value="2">دو انگشتی</option><option value="3" selected>سه انگشتی</option><option value="4">چهار انگشتی</option>
+  </select>
+  <label>سطح عملکرد گوشی</label>
+  <select id="level"><option value="basic">اقتصادی</option><option value="mid" selected>میان‌رده</option><option value="strong">قدرتمند</option></select>
+  <label>سرعت بازی</label>
+  <div class="choices speed" id="speedChoices">
+   <div class="choice active" data-speed="fast" onclick="pickSpeed('fast')">سرعتی ⚡</div>
+   <div class="choice" data-speed="medium" onclick="pickSpeed('medium')">متوسط 👻</div>
+   <div class="choice" data-speed="power" onclick="pickSpeed('power')">کند ولی قدرتی 💪</div>
+  </div>
+  <label>اندازه دکمه شلیک</label>
+  <div class="choices fire-choices" id="fireChoices">
+   <button type="button" class="choice active" data-v="29" onclick="pick(29)">29</button>
+   <button type="button" class="choice" data-v="47" onclick="pick(47)">47</button>
+   <button type="button" class="choice" data-v="85" onclick="pick(85)">85</button>
+  </div>
+  <button type="button" onclick="generate()">ساخت دوباره سنس</button>
+  <p class="note">با تغییر هر گزینه، سنس به‌صورت خودکار و متناسب با انتخاب‌های جدید از نو ساخته می‌شود.</p>
+  <div id="output" class="result hidden">
+   <div class="row"><b>پیشنهاد هوشمند SN RaNGo</b><span class="tag">Smart Engine</span></div>
+   <p id="resultFor" class="note" style="margin:6px 0 0"></p>
+   <div class="spec">
+    <div class="tile"><small>General</small><b id="g">—</b></div><div class="tile"><small>Red Dot</small><b id="r">—</b></div>
+    <div class="tile"><small>2X Scope</small><b id="x2">—</b></div><div class="tile"><small>4X Scope</small><b id="x4">—</b></div>
+    <div class="tile"><small>Sniper</small><b id="sn">—</b></div><div class="tile"><small>DPI پیشنهادی</small><b id="dpi">—</b></div>
+   </div>
+   <p>اندازه دکمه شلیک: <strong id="fireOut">۴۷</strong></p>
+   <div class="result" style="margin-top:12px">
+    <b>بازخورد بعد از تست داخل بازی</b>
+    <p class="note">نتیجه نشونه‌گیری چطور بود؟ با انتخاب بازخورد، پیشنهاد بعدی اصلاح می‌شود.</p>
+    <div class="choices">
+     <button class="secondary" onclick="feedback('high')">از سر رد می‌شه</button>
+     <button class="secondary" onclick="feedback('low')">به سر نمی‌رسه</button>
+    </div>
+    <button class="secondary" onclick="feedback('good')">کنترل خوبه</button>
+    <p id="feedbackStatus" class="note"></p>
+   </div>
+  </div>
+  <p class="note">موتور پیشنهاددهی این نسخه، برند گوشی، سطح عملکرد، سبک بازی، تعداد انگشت‌ها، سرعت بازی، اندازه دکمه شلیک و بازخورد تست را با هم ترکیب می‌کند. پیشنهادها نقطه شروع برای تست هستند و تضمین هدشات نیستند. این نسخه آفلاین است و هنوز به مدل هوش مصنوعی ابری وصل نشده؛ برای اتصال AI واقعی باید API از طریق سرور امن اضافه شود. برنامه تنظیمات بازی یا DPI گوشی را خودکار تغییر نمی‌دهد.</p>
+  <button class="secondary" onclick="back()">بازگشت به صفحه شروع</button>
+ </div>
+</section>
+<footer>SN RaNGo © Smart Sensitivity Engine v2.2</footer>
+</main>
+<script>
+let fire = 29;
+let speed = 'fast';
+let lastBase = null;
+let tuning = {general:0, red:0, scope2:0, scope4:0, sniper:0};
+
+const phoneProfiles = {
+  poco:      {label:'POCO', base:[188,174,162,151,92,500]},
+  huawei:    {label:'HUAWEI', base:[178,164,154,144,88,460]},
+  samsung:   {label:'SAMSUNG', base:[176,162,152,142,86,450]},
+  xiaomi:    {label:'Xiaomi', base:[182,168,158,148,90,475]},
+  iphone_old:{label:'iPhone 6–11', base:[166,153,144,134,82,390]},
+  iphone_new:{label:'iPhone 11–17', base:[192,178,168,158,96,520]}
+};
+
+const clamp = (n, min, max) => Math.max(min, Math.min(max, Math.round(n)));
+
+function enterApp(){
+  document.getElementById('welcome').classList.add('hidden');
+  document.getElementById('app').classList.remove('hidden');
+  generate();
+}
+function back(){
+  document.getElementById('app').classList.add('hidden');
+  document.getElementById('welcome').classList.remove('hidden');
+}
+function pick(value){
+  fire = Number(value);
+  document.querySelectorAll('#fireChoices .choice').forEach(el => {
+    el.classList.toggle('active', Number(el.dataset.v) === fire);
+  });
+  generate();
+}
+function pickSpeed(value){
+  speed = value;
+  document.querySelectorAll('#speedChoices .choice').forEach(el => {
+    el.classList.toggle('active', el.dataset.speed === speed);
+  });
+  generate();
+}
+function generate(){
+  const brand = document.getElementById('phoneBrand').value;
+  const profile = phoneProfiles[brand];
+  const level = document.getElementById('level').value;
+  const style = document.getElementById('playStyle').value;
+  const fingers = document.getElementById('control').value;
+
+  let values = profile.base.slice();
+
+  // Device performance profile
+  const levelAdjust = {
+    basic: [-12,-10,-9,-8,-5,-55],
+    mid:   [0,0,0,0,0,0],
+    strong:[7,6,5,4,3,25]
+  }[level];
+
+  // Play style
+  const styleAdjust = {
+    rush:     [8,7,5,3,-2,0],
+    balanced: [0,0,0,0,0,0],
+    headshot: [5,9,6,3,-3,0],
+    sniper:   [-8,-5,-3,4,10,0]
+  }[style];
+
+  // Finger layout
+  const fingerAdjust = {
+    '2': [-4,-3,-2,-1,0,0],
+    '3': [0,0,0,0,0,0],
+    '4': [3,2,2,1,1,0]
+  }[fingers];
+
+  // Game speed
+  const speedAdjust = {
+    fast:   [6,5,4,3,0,0],
+    medium: [0,0,0,0,0,0],
+    power:  [-7,-6,-5,-4,3,0]
+  }[speed];
+
+  // Fire-button size deliberately changes the sensitivity profile.
+  // Smaller button: more responsive drag profile; larger button: calmer profile.
+  const fireAdjust = {
+    29: [10,8,7,5,2,0],
+    47: [0,0,0,0,0,0],
+    85: [-10,-8,-7,-5,-2,0]
+  }[fire];
+
+  const tune = [tuning.general,tuning.red,tuning.scope2,tuning.scope4,tuning.sniper,0];
+
+  values = values.map((v,i) => {
+    const total = v + levelAdjust[i] + styleAdjust[i] +
+      fingerAdjust[i] + speedAdjust[i] + fireAdjust[i] + tune[i];
+    return clamp(total, i === 5 ? 300 : 0, i === 5 ? 600 : 200);
+  });
+
+  lastBase = values.slice();
+
+  const levelNames = {basic:'اقتصادی',mid:'میان‌رده',strong:'قدرتمند'};
+  const styleNames = {rush:'هجومی و راش',balanced:'متعادل',headshot:'هدشات و درگ‌شات',sniper:'اسنایپر'};
+  const fingerNames = {'2':'دو انگشتی','3':'سه انگشتی','4':'چهار انگشتی'};
+  const speedNames = {fast:'سرعتی',medium:'متوسط',power:'قدرتی'};
+
+  document.getElementById('brandLabel').textContent = profile.label;
+  document.getElementById('buildStatus').textContent = 'سنس ساخته شد';
+  document.getElementById('resultFor').textContent =
+    'گوشی: ' + profile.label + ' | ' + levelNames[level] +
+    ' | ' + fingerNames[fingers] + ' | ' + styleNames[style] +
+    ' | ' + speedNames[speed] + ' | Fire Button: ' + fire;
+
+  ['g','r','x2','x4','sn','dpi'].forEach((id,i) => {
+    document.getElementById(id).textContent = values[i];
+  });
+  document.getElementById('fireOut').textContent = fire;
+  document.getElementById('output').classList.remove('hidden');
+  document.getElementById('feedbackStatus').textContent = '';
+}
+
+function feedback(kind){
+  if(!lastBase) return;
+  if(kind === 'good'){
+    document.getElementById('feedbackStatus').textContent = 'این تنظیم برای تست فعلی مناسب بوده است.';
+    return;
+  }
+  const delta = kind === 'high' ? -4 : 4;
+  tuning.general += delta;
+  tuning.red += delta;
+  tuning.scope2 += Math.round(delta * 0.75);
+  tuning.scope4 += Math.round(delta * 0.5);
+  tuning.sniper += Math.round(delta * 0.25);
+  generate();
+  document.getElementById('feedbackStatus').textContent = 'پیشنهاد بر اساس بازخوردت کمی اصلاح شد.';
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  ['phoneBrand','level','playStyle','control'].forEach(id => {
+    document.getElementById(id).addEventListener('change', () => {
+      tuning = {general:0, red:0, scope2:0, scope4:0, sniper:0};
+      generate();
+    });
+  });
+  generate();
+});
+</script>
+<script>
+function applyPersianFont(root=document.body){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
+  acceptNode(node){
+   if(!node.nodeValue || !/[\u0600-\u06FF]/.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+   const parent=node.parentElement;
+   if(!parent || parent.closest('script,style,.fa-text')) return NodeFilter.FILTER_REJECT;
+   return NodeFilter.FILTER_ACCEPT;
+  }
+ });
+ const nodes=[]; while(walker.nextNode()) nodes.push(walker.currentNode);
+ for(const node of nodes){
+  const parts=node.nodeValue.split(/([\u0600-\u06FF\u200c\u200f\u202a-\u202e،؛؟٪٠-٩۰-۹]+)/g);
+  const frag=document.createDocumentFragment();
+  for(const part of parts){
+   if(/[\u0600-\u06FF]/.test(part)){
+    const span=document.createElement('span'); span.className='fa-text'; span.textContent=part; frag.appendChild(span);
+   }else if(part){frag.appendChild(document.createTextNode(part));}
+  }
+  node.parentNode.replaceChild(frag,node);
+ }
+}
+window.addEventListener('DOMContentLoaded',()=>applyPersianFont());
+</script>
+
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
+</body></html>
